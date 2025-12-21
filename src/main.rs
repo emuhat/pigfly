@@ -24,8 +24,8 @@ fn handle_client(mut stream: TcpStream) {
 }
 
 fn main() -> std::io::Result<()> {
-    let listener = TcpListener::bind("0.0.0.0:8080")?;
-    println!("Listening on 0.0.0.0:8080");
+    let listener = TcpListener::bind("0.0.0.0:8123")?;
+    println!("Listening on 0.0.0.0:8123");
 
     for stream in listener.incoming() {
         if let Ok(stream) = stream {
